@@ -1,10 +1,10 @@
-AI Career Platform
+# AI Career Platform
 
-A.Project Overview
+# Project Overview
 
 AI Career Platform is a web-based platform developed during a hackathon to connect students, employers, and college administrators in one centralized system.
 
-B.Main Modules
+# Main Modules
 
 1. Student Dashboard
 
@@ -29,7 +29,7 @@ a.College administration interface
 b.Platform management functionalities
 
 
-C.Technology Stack
+# Technology Stack
 
 1.HTML
 
@@ -46,7 +46,7 @@ C.Technology Stack
 7.Firebase
 
 
-D.Project Structure
+# Project Structure
 
 a.Frontend dashboards
 
@@ -61,7 +61,7 @@ e.Database models
 d.Firebase integration
 
 
-E.Installation and Setup
+# Installation and Setup
 
 1. Clone this repository.
 
