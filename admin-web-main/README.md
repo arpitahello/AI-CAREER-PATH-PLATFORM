@@ -1,110 +1,89 @@
-\# AI Career Platform
+AI Career Platform
 
-
-
-\## Project Overview
+A.Project Overview
 
 AI Career Platform is a web-based platform developed during a hackathon to connect students, employers, and college administrators in one centralized system.
 
+B.Main Modules
+
+1. Student Dashboard
+
+a.Student profile management
+
+b.Career-related functionalities
+
+c.Job and opportunity-related features
+
+2. Employer Dashboard
+
+a.Employer interface
+
+b.Job posting management
+
+c.Student information access
+
+3. College Admin Dashboard
+
+a.College administration interface
+
+b.Platform management functionalities
 
 
-\## Main Modules
+C.Technology Stack
+
+1.HTML
+
+2.CSS
+
+3.JavaScript
+
+4.Node.js
+
+5.Express.js
+
+6.MongoDB
+
+7.Firebase
 
 
+D.Project Structure
 
-\### 1. Student Dashboard
+a.Frontend dashboards
 
-\- Student profile management
+b.Backend server
 
-\- Career-related functionalities
+c.REST API routes
 
-\- Job and opportunity-related features
+d.Authentication middleware
 
+e.Database models
 
-
-\### 2. Employer Dashboard
-
-\- Employer interface
-
-\- Job posting management
-
-\- Student information access
+d.Firebase integration
 
 
+E.Installation and Setup
 
-\### 3. College Admin Dashboard
+1. Clone this repository.
 
-\- College administration interface
+2. Navigate to the backend directory.
 
-\- Platform management functionalities
+3. Run `npm install`.
 
+4. Configure the required environment variables using `.env.example`.
 
-
-\## Technology Stack
-
-\- HTML
-
-\- CSS
-
-\- JavaScript
-
-\- Node.js
-
-\- Express.js
-
-\- MongoDB
-
-\- Firebase
+5. Start the backend using `npm start`.
 
 
-
-\## Project Structure
-
-\- Frontend dashboards
-
-\- Backend server
-
-\- REST API routes
-
-\- Authentication middleware
-
-\- Database models
-
-\- Firebase integration
-
-
-
-\## Installation and Setup
-
-1\. Clone this repository.
-
-2\. Navigate to the backend directory.
-
-3\. Run `npm install`.
-
-4\. Configure the required environment variables using `.env.example`.
-
-5\. Start the backend using `npm start`.
-
-
-
-\## Hackathon Project
+# Hackathon Project
 
 Developed collaboratively as part of a hackathon.
 
 
+# Future Scope
 
-\## Team Contributions
+1.Additional career-related features
 
-Add the names of team members and their respective contributions here.
+2.Improved application security
 
-
-
-\## Future Scope
-
-\- Additional career-related features
-
-\- Improved application security
-
-\- Enhanced platform scalability
+3.Enhanced platform scalability
 
