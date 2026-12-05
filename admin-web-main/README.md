@@ -8,70 +8,70 @@ AI Career Platform is a web-based platform developed during a hackathon to conne
 
 1. Student Dashboard
 
-a.Student profile management
+   a. Student profile management
 
-b.Career-related functionalities
+   b. Career-related functionalities
 
-c.Job and opportunity-related features
+   c. Job and opportunity-related features
 
 2. Employer Dashboard
 
-a.Employer interface
+   a. Employer interface
 
-b.Job posting management
+   b. Job posting management
 
-c.Student information access
+   c. Student information access
 
 3. College Admin Dashboard
 
-a.College administration interface
+   a. College administration interface
 
-b.Platform management functionalities
+   b. Platform management functionalities
 
 
 # Technology Stack
 
-1.HTML
+   1.HTML
 
-2.CSS
+   2.CSS
 
-3.JavaScript
+   3.JavaScript
 
-4.Node.js
+   4.Node.js
 
-5.Express.js
+   5.Express.js
 
-6.MongoDB
+   6.MongoDB
 
-7.Firebase
+   7.Firebase
 
 
 # Project Structure
 
-a.Frontend dashboards
+   a. Frontend dashboards
 
-b.Backend server
+   b. Backend server
 
-c.REST API routes
+   c. REST API routes
 
-d.Authentication middleware
+   d. Authentication middleware
 
-e.Database models
+   e. Database models
 
-d.Firebase integration
+   f. Firebase integration
 
 
 # Installation and Setup
 
-1. Clone this repository.
+  1. Clone this repository.
 
-2. Navigate to the backend directory.
+  2. Navigate to the backend directory.
 
-3. Run `npm install`.
+  3. Run `npm install`.
 
-4. Configure the required environment variables using `.env.example`.
+  4. Configure the required environment variables using `.env.example`.
 
-5. Start the backend using `npm start`.
+  5. Start the backend using `npm start`.
 
 
 # Hackathon Project
@@ -81,9 +81,9 @@ Developed collaboratively as part of a hackathon.
 
 # Future Scope
 
-1.Additional career-related features
+  1.Additional career-related features
 
-2.Improved application security
+  2.Improved application security
 
-3.Enhanced platform scalability
+  3.Enhanced platform scalability
 
